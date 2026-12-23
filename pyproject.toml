@@ -1,16 +1,19 @@
 [project]
 name = "web-info-extractor"
 version = "0.1.0"
-description = "Add your description here"
+description = "Extract page title and deduplicated HTTP/HTTPS links from web pages"
 readme = "README.md"
 authors = [
     { name = "TouchingFish", email = "3264417406@qq.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "requests>=2.34.2",
+]
 
 [project.scripts]
-web-info-extractor = "web_info_extractor:main"
+web-info-extractor = "web_info_extractor.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
