@@ -82,7 +82,9 @@ def test_parse_html_extracts_title_and_deduplicates_links_in_order() -> None:
 
 
 def test_parse_html_handles_missing_and_blank_title() -> None:
-    missing = parse_html("<html><body><a href='/a'>A</a></body></html>", "https://a.test")
+    missing = parse_html(
+        "<html><body><a href='/a'>A</a></body></html>", "https://a.test"
+    )
     blank = parse_html("<html><head><title>   </title></head></html>", "https://a.test")
 
     assert missing.title == ""

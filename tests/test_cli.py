@@ -55,4 +55,7 @@ def test_cli_main_returns_one_on_fetch_error(
 
     assert exit_code == 1
     assert captured.out == ""
-    assert "Error: Failed to fetch https://example.com/: connection refused" in captured.err
+    assert (
+        "Error: Failed to fetch https://example.com/: connection refused"
+        in captured.err
+    )
